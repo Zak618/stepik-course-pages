@@ -1,0 +1,10 @@
+/* The iframe reserves enough room for every variant and narrow screens.
+   Keep that room inside the example instead of a blank strip below its card. */
+.lab[data-scene]{min-height:100vh;display:flex;flex-direction:column}
+.lab[data-scene]>*{flex-shrink:0}
+.lab[data-scene]>.stage{flex-grow:1}
+.lab[data-scene]:has(>.stage)>.query{margin-bottom:0}
+.lab[data-scene]:has(>.stage)>.result-label{margin-top:0}
+.lab[data-scene]:not(:has(>.stage))>.trail{flex-grow:1;min-height:20px}
+.lab[data-scene]:not(:has(>.stage))>.formula{flex-grow:1}
+.lab[data-scene]>.trail:before,.lab[data-scene]>.trail:after{top:50%}
