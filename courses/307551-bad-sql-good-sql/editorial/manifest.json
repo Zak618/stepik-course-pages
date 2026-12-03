@@ -8,6 +8,7 @@
   "prose": "modules/01.mjs … modules/10.mjs",
   "composition": "revisions.mjs",
   "difficultyAndOrder": "progression.mjs",
+  "difficultyLegend": "Первый урок, шаг о прохождении курса. В заданиях только звёздочки без подписей.",
   "visuals": "visuals/",
   "purpose": "Последняя редакция текста поверх исходных материалов. Задания и проверяющий код сохраняются.",
   "rules": [

@@ -9,7 +9,7 @@ try{
  const all=await response.json();let html;
  if(kind==='filter'){
   const example=all.and,rows=objects(example.source);
-  html=wrap('<div class="rows">'+rows.map((r,i)=>`<div class="row ${Number(r.price)<=8000&&r.stock>0?'':'muted'}" style="--i:${i}"><span>${esc(r.name)}</span><span class="mark"><span class="${Number(r.price)<=8000?'yes':'no'}">${Number(r.price)<=8000?'✓':'×'}</span> <span class="${r.stock>0?'yes':'no'}">${r.stock>0?'✓':'×'}</span></span></div>`).join('')+'</div>', 'price ≤ 8000 AND stock > 0',example.variants[1].result.rows.length,'Прошли обе проверки');
+  html=wrap('<div class="rows">'+rows.map((r,i)=>`<div class="row ${Number(r.price)<=8000&&r.stock>0?'':'muted'}" style="--i:${i}"><span>${esc(r.name)}</span><span class="mark"><span class="${Number(r.price)<=8000?'yes':'no'}">${Number(r.price)}${Number(r.price)<=8000?'✓':'×'}</span> <span class="${r.stock>0?'yes':'no'}">${r.stock}${r.stock>0?'✓':'×'}</span></span></div>`).join('')+'</div>', 'price ≤ 8000 AND stock > 0',example.variants[1].result.rows.length,'Прошли обе проверки');
  }else if(kind==='like'){
   const example=all.like,rows=objects(example.source.subscribers);
   html=wrap('<div class="rows">'+rows.map((r,i)=>`<div class="row ${r.code.startsWith('AB')?'':'muted'}" style="--i:${i}"><strong>${r.code.startsWith('AB')?'<span class="yes">AB</span>'+esc(r.code.slice(2)):esc(r.code)}</strong><span class="mark">${r.code.startsWith('AB')?'✓':'·'}</span></div>`).join('')+'</div>',"code LIKE 'AB%'",example.variants[0].result.rows.length,'Начинаются с AB');
@@ -23,7 +23,7 @@ try{
   html=`<p class="expression">GROUP BY city</p><div class="label">Номера продаж внутри групп</div><div class="buckets">${groups}</div>`;
  }else if(kind==='inner'){
   const example=all.inner,customers=objects(example.source.customers),orders=objects(example.source.orders);
-  html=wrap('<div class="label">Заказ → покупатель · только paid</div><div class="rows join">'+orders.map((r,i)=>{const c=customers.find(c=>c.id===r.customer_id);return `<div class="row ${c&&r.status==='paid'?'':'muted'}" style="--i:${i}"><span>#${r.id}</span><span class="arrow">→</span><strong>${c?esc(c.name)+' #'+c.id:'нет пары'}</strong></div>`;}).join('')+'</div>','INNER JOIN + WHERE',example.variants[0].result.rows.length,'Совпали и оплачены');
+  html=wrap('<div class="label">Заказ → покупатель · только paid</div><div class="rows join">'+orders.map((r,i)=>{const c=customers.find(c=>c.id===r.customer_id);return `<div class="row ${c&&r.status==='paid'?'':'muted'}" style="--i:${i}"><span>#${r.id}</span><span class="arrow">→</span><strong>${c?esc(c.name)+' #'+c.id:'нет пары'}</strong><small>${esc(r.status)}</small></div>`;}).join('')+'</div>','INNER JOIN + WHERE',example.variants[0].result.rows.length,'Совпали и оплачены');
  }else if(kind==='timezones'){
   const row=all.timezones.variants[0].result.rows.find(r=>r[0]===5);
   const date=s=>s.slice(8,10)+'.'+s.slice(5,7),time=s=>s.slice(11,16);
