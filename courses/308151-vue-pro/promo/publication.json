@@ -1,0 +1,21 @@
+{
+  "course": 308151,
+  "version": "vue-pro-promo-20261204-1",
+  "url": "https://stepik.org/course/308151/promo",
+  "publishedAt": "2026-12-04T11:50:50.696Z",
+  "fields": [
+    "summary",
+    "workload",
+    "acquired_skills",
+    "description",
+    "target_audience",
+    "requirements",
+    "learning_format",
+    "acquired_assets"
+  ],
+  "scenes": 4,
+  "modulesPreserved": 13,
+  "lessonsPreserved": 72,
+  "stepsPreserved": 602,
+  "settingsUnchanged": true
+}

@@ -35,7 +35,7 @@ try{
     for(const element of await description.locator('iframe').all()){
       await element.scrollIntoViewIfNeeded();
       const frame=await(await element.elementHandle()).contentFrame();
-      await frame.waitForLoadState('load',{timeout:30000});await frame.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
+      await frame.waitForLoadState('load',{timeout:30000});await frame.locator('main').waitFor();await frame.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
       const metrics=await frame.evaluate(()=>({width:innerWidth,height:innerHeight,x:document.documentElement.scrollWidth-innerWidth,y:document.documentElement.scrollHeight-innerHeight}));
       assert.ok(metrics.x<=1&&metrics.y<=1,JSON.stringify({viewport:width,...metrics}));
       const ancestors=await element.evaluate(el=>{const result=[];for(let node=el.parentElement;node&&node!==document.body;node=node.parentElement){const s=getComputedStyle(node);if(['auto','scroll'].includes(s.overflowY)&&node.scrollHeight>node.clientHeight+1)result.push(node.className);}return result;});
@@ -45,9 +45,17 @@ try{
     }
     if([390,1618].includes(width)){
       await description.locator('iframe').first().scrollIntoViewIfNeeded();
+      // Allow Chrome to composite the previously offscreen cross-origin frame.
+      await page.waitForTimeout(300);
       await page.screenshot({path:dir+'/'+(live?'live':'native-preview')+'-'+width+'.png'});
     }
   }
-  await writeFile(dir+'/'+(live?'live':'native')+'-checks.json',JSON.stringify({live,stepikWrites:0,results},null,2),{mode:0o600});
-  console.log(JSON.stringify({live,frames:4,checks:results.length,innerScrolls:0,outerScrolls:0}));
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  const state=description.locator('iframe[src*="state.html"]');await state.scrollIntoViewIfNeeded();
+  const animated=await(await state.elementHandle()).contentFrame();
+  await animated.waitForFunction(()=>!document.documentElement.hasAttribute('data-paused'));
+  const initial=await animated.locator('[data-total]').innerText();await page.waitForTimeout(4300);
+  assert.notEqual(await animated.locator('[data-total]').innerText(),initial,'Animation runs inside real Stepik');
+  await writeFile(dir+'/'+(live?'live':'native')+'-checks.json',JSON.stringify({live,stepikWrites:0,automaticValues:true,results},null,2),{mode:0o600});
+  console.log(JSON.stringify({live,frames:4,checks:results.length,automaticValues:true,innerScrolls:0,outerScrolls:0}));
 }finally{await context.unrouteAll({behavior:'ignoreErrors'});await browser.close();}

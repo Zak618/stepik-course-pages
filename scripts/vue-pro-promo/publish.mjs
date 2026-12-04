@@ -21,8 +21,11 @@ const outline=s=>({
   sources:byId(s.sources.map(x=>pick(x,['id','lesson','position','block','cost','is_solutions_unlocked','max_submissions_count']))),
 });
 function verifyFields(course){
+  // Observed after the single PUT: Stepik removes iframe loading="lazy".
+  // Keep every layout attribute and every character of native text checked.
+  const normalized=html=>canonical(html.replace(/(<iframe\b[^>]*?)\sloading="lazy"/g,'$1')).replace(/\s+/g,'');
   for(const key of keys){
-    if(typeof fields[key]==='string'&&fields[key].includes('<'))assert.equal(canonical(course[key]).replace(/\s+/g,''),canonical(fields[key]).replace(/\s+/g,''),'Sanitized '+key);
+    if(typeof fields[key]==='string'&&fields[key].includes('<'))assert.equal(normalized(course[key]),normalized(fields[key]),'Sanitized '+key);
     else assert.deepEqual(course[key],fields[key],'Saved '+key);
   }
   assert.equal((course.description.match(/<iframe\b/g)||[]).length,4);
