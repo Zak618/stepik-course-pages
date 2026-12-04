@@ -1,0 +1,147 @@
+{
+  "course": 308151,
+  "title": "Vue (pro)",
+  "modules": [
+    {
+      "position": 1,
+      "title": "Общая информация о курсе"
+    },
+    {
+      "position": 2,
+      "title": "Vue: основы"
+    },
+    {
+      "position": 3,
+      "title": "Vue: компоненты и формы"
+    },
+    {
+      "position": 4,
+      "title": "Vue: маршрутизация и состояние"
+    },
+    {
+      "position": 5,
+      "title": "Vue: работа с HTTP API"
+    },
+    {
+      "position": 6,
+      "title": "Проект: интерфейс сервиса доставки"
+    },
+    {
+      "position": 7,
+      "title": "Git для Vue-проекта"
+    },
+    {
+      "position": 8,
+      "title": "Docker для Vue-проекта"
+    },
+    {
+      "position": 9,
+      "title": "Vue: тестирование и сборка"
+    },
+    {
+      "position": 10,
+      "title": "Компоненты и производительность"
+    },
+    {
+      "position": 11,
+      "title": "Публикация приложения"
+    },
+    {
+      "position": 12,
+      "title": "Самостоятельный проект"
+    }
+  ],
+  "groups": [
+    {
+      "id": "introduction",
+      "title": "Введение",
+      "pages": [
+        {
+          "slug": "01-welcome",
+          "title": "Добро пожаловать",
+          "url": "/courses/308151-vue-pro/introduction/01-welcome.html",
+          "type": "text"
+        },
+        {
+          "slug": "02-project",
+          "title": "Что будем собирать",
+          "url": "/courses/308151-vue-pro/introduction/02-project.html",
+          "type": "text"
+        },
+        {
+          "slug": "03-telegram",
+          "title": "Будем на связи",
+          "url": "/courses/308151-vue-pro/introduction/03-telegram.html",
+          "type": "text"
+        },
+        {
+          "slug": "04-rules",
+          "title": "Как общаемся на курсе",
+          "url": "/courses/308151-vue-pro/introduction/04-rules.html",
+          "type": "text"
+        },
+        {
+          "slug": "05-map",
+          "title": "Карта курсов",
+          "url": "/courses/308151-vue-pro/introduction/05-map.html",
+          "type": "text"
+        },
+        {
+          "slug": "06-practice",
+          "title": "Как будем учиться",
+          "url": "/courses/308151-vue-pro/introduction/06-practice.html",
+          "type": "text"
+        },
+        {
+          "slug": "07-materials",
+          "title": "Материалы и запуск",
+          "url": "/courses/308151-vue-pro/introduction/07-materials.html",
+          "type": "text"
+        },
+        {
+          "slug": "08-api",
+          "title": "Учебное API",
+          "url": "/courses/308151-vue-pro/introduction/08-api.html",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "title": "Что дальше",
+      "pages": [
+        {
+          "slug": "01-finish",
+          "title": "Вы собрали своё приложение",
+          "url": "/courses/308151-vue-pro/modules/13-next/01-finish.html",
+          "type": "text"
+        },
+        {
+          "slug": "02-feedback",
+          "title": "Что понравилось и чего не хватило",
+          "url": "/courses/308151-vue-pro/modules/13-next/02-feedback.html",
+          "type": "free-answer"
+        },
+        {
+          "slug": "03-telegram",
+          "title": "До встречи в Telegram",
+          "url": "/courses/308151-vue-pro/modules/13-next/03-telegram.html",
+          "type": "text"
+        },
+        {
+          "slug": "04-next",
+          "title": "Куда двигаться дальше",
+          "url": "/courses/308151-vue-pro/modules/13-next/04-next.html",
+          "type": "text"
+        },
+        {
+          "slug": "05-map",
+          "title": "Выберите свой маршрут",
+          "url": "/courses/308151-vue-pro/modules/13-next/05-map.html",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "stepikWrites": 0
+}
