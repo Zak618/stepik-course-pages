@@ -1,0 +1,396 @@
+{
+  "modules": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "lessons": [
+    {
+      "module": 11,
+      "title": "Несколько совпадений на одну строку",
+      "key": "fanout",
+      "id": 2740226,
+      "unit": 2780725,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 11,
+      "title": "Соединение трёх таблиц",
+      "key": "three-joins",
+      "id": 2740227,
+      "unit": 2780726,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 11,
+      "title": "Куда пропали записи",
+      "key": "missing-rows",
+      "id": 2740228,
+      "unit": 2780727,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 11,
+      "title": "Условия в ON и WHERE",
+      "key": "on-where",
+      "id": 2740229,
+      "unit": 2780728,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 11,
+      "title": "Почему сумма стала больше",
+      "key": "inflated-sum",
+      "id": 2740230,
+      "unit": 2780729,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 11,
+      "title": "Почему DISTINCT не всегда помогает",
+      "key": "distinct-trap",
+      "id": 2740231,
+      "unit": 2780730,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Подзапрос в условии",
+      "key": "subquery-in",
+      "id": 2740232,
+      "unit": 2780731,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Подзапрос в FROM",
+      "key": "derived",
+      "id": 2740233,
+      "unit": 2780732,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Когда нужно одно значение",
+      "key": "scalar",
+      "id": 2740234,
+      "unit": 2780733,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Проверка наличия через EXISTS",
+      "key": "exists",
+      "id": 2740235,
+      "unit": 2780734,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Проверка отсутствия через NOT EXISTS",
+      "key": "not-exists",
+      "id": 2740236,
+      "unit": 2780735,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 12,
+      "title": "Ловушки NOT IN и NULL",
+      "key": "not-in-null",
+      "id": 2740237,
+      "unit": 2780736,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 13,
+      "title": "Объединение через UNION ALL",
+      "key": "union-all",
+      "id": 2740238,
+      "unit": 2780737,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 13,
+      "title": "Уникальные строки через UNION",
+      "key": "union-distinct",
+      "id": 2740239,
+      "unit": 2780738,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 13,
+      "title": "Общие строки через EXISTS",
+      "key": "intersection",
+      "id": 2740240,
+      "unit": 2780739,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 13,
+      "title": "Разница выборок через NOT EXISTS",
+      "key": "difference",
+      "id": 2740241,
+      "unit": 2780740,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 13,
+      "title": "Полное соединение без FULL JOIN",
+      "key": "full-join",
+      "id": 2740242,
+      "unit": 2780741,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Первое выражение WITH",
+      "key": "with-first",
+      "id": 2740243,
+      "unit": 2780742,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Запрос из нескольких этапов",
+      "key": "with-stages",
+      "id": 2740244,
+      "unit": 2780743,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Промежуточный результат",
+      "key": "with-checkpoints",
+      "id": 2740245,
+      "unit": 2780744,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Первый рекурсивный запрос",
+      "key": "recursive-first",
+      "id": 2740246,
+      "unit": 2780745,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Работа с деревом",
+      "key": "tree-walk",
+      "id": 2740247,
+      "unit": 2780746,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 14,
+      "title": "Когда рекурсия должна остановиться",
+      "key": "recursion-stop",
+      "id": 2740248,
+      "unit": 2780747,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 15,
+      "title": "Что делает OVER",
+      "key": "over",
+      "id": 2740249,
+      "unit": 2780748,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 15,
+      "title": "Группы в окне через PARTITION BY",
+      "key": "partition",
+      "id": 2740250,
+      "unit": 2780749,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 15,
+      "title": "Порядок внутри окна",
+      "key": "window-order",
+      "id": 2740251,
+      "unit": 2780750,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 15,
+      "title": "Номера строк через ROW_NUMBER",
+      "key": "row-number",
+      "id": 2740252,
+      "unit": 2780751,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 15,
+      "title": "RANK и DENSE_RANK",
+      "key": "ranks",
+      "id": 2740253,
+      "unit": 2780752,
+      "tasks": [
+        3,
+        6
+      ]
+    },
+    {
+      "module": 15,
+      "title": "Лучшие записи в каждой группе",
+      "key": "top-per-group",
+      "id": 2740255,
+      "unit": 2780754,
+      "tasks": [
+        3,
+        5
+      ]
+    }
+  ],
+  "counts": {
+    "lessons": 29,
+    "tasks": 224,
+    "sql": 141,
+    "choices": 83
+  },
+  "version": "sql15-v1",
+  "privateData": "Grading code, reference solutions and publication journal are not public assets.",
+  "sources": [
+    {
+      "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "label": "Что произошло у Cloudflare"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/join.html"
+    },
+    {
+      "label": "Как Looker объясняет повторный подсчёт",
+      "url": "https://docs.cloud.google.com/looker/docs/best-practices/understanding-symmetric-aggregates"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/any-in-some-subqueries.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/derived-tables.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/scalar-subqueries.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/exists-and-not-exists-subqueries.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/union.html"
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/oct21-post-incident-analysis/",
+      "label": "Как GitHub разбирал расхождение баз"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/with.html"
+    },
+    {
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "label": "Разбор чрезмерного перебора у Cloudflare"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/window-functions-usage.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/window-functions-frames.html"
+    },
+    {
+      "label": "Разбор в документации MySQL",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html"
+    }
+  ]
+}
