@@ -38,9 +38,14 @@ try {
           await page.goto(`https://stepik.org/lesson/${target.lesson}/step/${item.position}?unit=${target.unit}`,{waitUntil:'domcontentloaded'});
           await page.locator('.html-content').first().waitFor({timeout:45000});
         } else await page.locator('.html-content').first().evaluate((el,html)=>{el.innerHTML=html;},item.text);
+        const expectedFrames=[...item.text.matchAll(/<iframe\b/g)].length;
+        await page.waitForFunction(expected=>document.querySelector('.html-content')?.querySelectorAll('iframe').length===expected,expectedFrames);
         const iframe = page.locator('.html-content').first().locator('iframe');
         if(await iframe.count()) {
           const frame = await iframe.elementHandle().then(handle=>handle.contentFrame());
+          await frame.waitForLoadState('load',{timeout:30000});
+          await frame.evaluate(()=>document.fonts.ready);
+          await frame.waitForTimeout(100);
           await frame.locator('main').waitFor({timeout:30000});
           const inside = await frame.evaluate(()=>({height:document.documentElement.scrollHeight,width:document.documentElement.scrollWidth,viewport:innerWidth,mainBottom:document.querySelector('main').getBoundingClientRect().bottom}));
           const outside = await iframe.boundingBox();
