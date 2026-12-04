@@ -2,6 +2,8 @@
 
 Введение и финальный модуль «Что дальше» для [Vue (pro)](https://stepik.org/course/308151/syllabus).
 
+[Введение](https://stepik.org/lesson/2745495/step/1?unit=2786065) · [Финальный модуль](https://stepik.org/lesson/2767776/step/1?unit=2808688). Загружены 4 декабря 2026 года через WEB HACKER. Остальные уроки, задания, баллы и настройки сохранены.
+
 ```sh
 node scripts/vue-pro/build.mjs
 node scripts/vue-pro/preview.mjs

@@ -1,0 +1,27 @@
+{
+  "version": "vue-pro-20261204-3",
+  "course": 308151,
+  "introduction": {
+    "lesson": 2745495,
+    "unit": 2786065,
+    "steps": 8,
+    "url": "https://stepik.org/lesson/2745495/step/1?unit=2786065"
+  },
+  "finale": {
+    "section": 797479,
+    "lesson": 2767776,
+    "unit": 2808688,
+    "steps": 5,
+    "url": "https://stepik.org/lesson/2767776/step/1?unit=2808688"
+  },
+  "preservedLessons": 70,
+  "preservedSteps": 589,
+  "preservedOriginalIntroIds": [
+    12601780,
+    12601781,
+    12601782,
+    12601783
+  ],
+  "settingsUnchanged": true,
+  "freeAnswer": true
+}
