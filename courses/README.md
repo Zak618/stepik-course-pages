@@ -8,6 +8,7 @@
 
 | Курс | Папка |
 | --- | --- |
+| Vue (pro) | [308151-vue-pro](308151-vue-pro/README.md) |
 | GO Exclusive | [300560-go-exclusive](300560-go-exclusive/introduction/README.md) |
 | TypeScript (mini) | [290426-typescript-mini](290426-typescript-mini/introduction/README.md) |
 | HTML Exclusive | [289356-html-exclusive](289356-html-exclusive/introduction/README.md) |
