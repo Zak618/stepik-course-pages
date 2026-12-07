@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3977311,"title":"Параметр функции","variants":[{"label":"Пример","html":"","css":"","js":"function greet(name) {\n  console.log('Привет, ' + name + '!');\n}\ngreet('Анна');\ngreet('Вера');","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

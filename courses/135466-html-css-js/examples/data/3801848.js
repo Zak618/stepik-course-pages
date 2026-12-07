@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3801848,"title":"Кнопка button","variants":[{"label":"Обычная и отключённая","html":"<button type=\"button\">Добавить место</button>\n<button type=\"button\" disabled>Недоступно</button>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

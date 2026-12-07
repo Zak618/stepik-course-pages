@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4645317,"title":"Символы в content","variants":[{"label":"Стрелка","html":"<p class=\"next\">Продолжить</p>","css":".next::after {\n  content: \" →\";\n  color: #8c71c4;\n  font-size: 24px;\n}","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

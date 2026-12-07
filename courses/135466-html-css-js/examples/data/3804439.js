@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3804439,"title":"Псевдоклассы","variants":[{"label":"hover и focus","html":"<button type=\"button\">Наведите указатель</button>\n<input placeholder=\"Или поставьте сюда фокус\">","css":"button:hover { background: #a05580; }\ninput:focus { outline: 3px solid #c2b4ee; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

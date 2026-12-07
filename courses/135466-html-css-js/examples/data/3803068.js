@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3803068,"title":"Изображение внутри ссылки","variants":[{"label":"Картинка-ссылка","html":"<a href=\"../assets/destination.html\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img src=\"../assets/landscape.svg\" alt=\"Открыть маршрут к озеру\" width=\"240\">\n</a>","css":"","js":"","id":"1"}],"popups":true,"drag":false,"previewHeight":260};

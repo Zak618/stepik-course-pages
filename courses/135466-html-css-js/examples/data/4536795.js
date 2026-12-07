@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536795,"title":"Двумерный массив","variants":[{"label":"Пример","html":"","css":"","js":"const seats = [\n  ['Анна', 'Вера'],\n  ['Олег', 'Ира']\n];\nconsole.log(seats[0][1]);\nconsole.log(seats[1][0]);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

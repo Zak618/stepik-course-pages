@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3804567,"title":"font-weight","variants":[{"label":"Толщина","html":"<p class=\"regular\">Обычное начертание</p>\n<p class=\"bold\">Жирное начертание</p>","css":".regular { font-weight: 400; }\n.bold { font-weight: 700; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

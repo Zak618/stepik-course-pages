@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3957072,"title":"let и var","variants":[{"label":"Пример","html":"","css":"","js":"let city = 'Самара';\nvar days = 3;\ncity = 'Казань';\ndays = 4;\nconsole.log(city, days);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

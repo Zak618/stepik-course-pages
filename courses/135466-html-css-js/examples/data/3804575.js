@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3804575,"title":"font-size","variants":[{"label":"Размеры","html":"<p class=\"small\">Небольшая подпись</p>\n<p class=\"large\">Крупный текст</p>","css":".small { font-size: 14px; }\n.large { font-size: 28px; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

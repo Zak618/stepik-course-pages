@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3982607,"title":"Что происходит после return","variants":[{"label":"Пример","html":"","css":"","js":"function getMessage() {\n  return 'Готово';\n  console.log('Эта строка не выполнится');\n}\nconsole.log(getMessage());","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

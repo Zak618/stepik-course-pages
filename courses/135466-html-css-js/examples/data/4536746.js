@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536746,"title":"Область видимости let и var","variants":[{"label":"Пример","html":"","css":"","js":"if (true) {\n  var outside = 'var виден за блоком';\n  let inside = 'let виден в блоке';\n  console.log(inside);\n}\nconsole.log(outside);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

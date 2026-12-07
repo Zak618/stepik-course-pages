@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974532,"title":"Разница между ?? и ||","variants":[{"label":"Пример","html":"","css":"","js":"const discount = 0;\nconsole.log(discount || 15);\nconsole.log(discount ?? 15);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

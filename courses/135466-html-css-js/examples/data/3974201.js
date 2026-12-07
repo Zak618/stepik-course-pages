@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974201,"title":"Логические операторы","variants":[{"label":"Пример","html":"","css":"","js":"const hasTicket = true;\nconst hasDocument = false;\nconsole.log(hasTicket && hasDocument);\nconsole.log(hasTicket || hasDocument);\nconsole.log(!hasTicket);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

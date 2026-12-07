@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974403,"title":"Тернарный оператор","variants":[{"label":"Пример","html":"","css":"","js":"const age = 17;\nconst price = age < 18 ? 300 : 500;\nconsole.log(price);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

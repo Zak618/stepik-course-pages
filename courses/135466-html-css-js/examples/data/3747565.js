@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3747565,"title":"Блочные элементы","variants":[{"label":"Новая строка","html":"<div>Первый блок</div>\n<div>Второй блок</div>\n<p>Ещё один блок.</p>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

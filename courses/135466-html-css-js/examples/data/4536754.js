@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536754,"title":"Имена констант","variants":[{"label":"Пример","html":"","css":"","js":"const MINUTES_IN_HOUR = 60;\nconst hours = 2;\nconsole.log(hours * MINUTES_IN_HOUR);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

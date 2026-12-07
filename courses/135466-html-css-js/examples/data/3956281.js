@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3956281,"title":"Вывод в консоль","variants":[{"label":"Пример","html":"","css":"","js":"console.log('Маршрут готов');\nconsole.log(3 + 4);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

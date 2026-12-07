@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3754748,"title":"Вложенный список","variants":[{"label":"Пункты и подпункты","html":"<ul>\n  <li>Утро\n    <ol>\n      <li>Кофе</li>\n      <li>Прогулка</li>\n    </ol>\n  </li>\n  <li>Вечер</li>\n</ul>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

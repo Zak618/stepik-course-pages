@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3737428,"title":"Парные и одиночные теги","variants":[{"label":"Пара тегов","html":"<p>Этот текст находится внутри абзаца.</p>","css":"","js":"","id":"1"},{"label":"Одиночный тег","html":"<p>Первая строка<br>Вторая строка</p>","css":"","js":"","id":"2"}],"drag":false,"previewHeight":260};

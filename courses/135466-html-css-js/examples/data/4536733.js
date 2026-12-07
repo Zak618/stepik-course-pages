@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536733,"title":"Скрипт на странице","variants":[{"label":"Меняем текст","html":"<p id=\"status\">Ожидаем действие…</p>","css":"","js":"const status = document.querySelector(\"#status\");\nstatus.textContent = \"Готово\";","id":"1"}],"defaultLanguage":"js","drag":false,"previewHeight":260};

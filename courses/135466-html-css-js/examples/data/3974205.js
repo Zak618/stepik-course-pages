@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974205,"title":"Функция","variants":[{"label":"Пример","html":"","css":"","js":"function greet() {\n  console.log('Рады видеть вас!');\n}\ngreet();\ngreet();","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

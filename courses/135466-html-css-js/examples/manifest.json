@@ -1,0 +1,1103 @@
+{
+  "version": "html-interactive-20261207-1",
+  "examples": [
+    {
+      "step": 3737295,
+      "title": "Текст и его разметка",
+      "module": 2,
+      "lesson": "HTML: краткая информация",
+      "position": 6,
+      "variants": 1,
+      "page": "pages/3737295.html"
+    },
+    {
+      "step": 3737428,
+      "title": "Парные и одиночные теги",
+      "module": 2,
+      "lesson": "HTML теги",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3737428.html"
+    },
+    {
+      "step": 3737619,
+      "title": "Вложенные теги",
+      "module": 2,
+      "lesson": "HTML теги",
+      "position": 5,
+      "variants": 2,
+      "page": "pages/3737619.html"
+    },
+    {
+      "step": 3737673,
+      "title": "Атрибуты HTML",
+      "module": 2,
+      "lesson": "HTML атрибуты ",
+      "position": 1,
+      "variants": 3,
+      "page": "pages/3737673.html"
+    },
+    {
+      "step": 3740550,
+      "title": "HTML-документ",
+      "module": 4,
+      "lesson": "HTML-документ",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3740550.html"
+    },
+    {
+      "step": 3763597,
+      "title": "HTML-песочница",
+      "module": 2,
+      "lesson": "HTML компилятор для тестов",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3763597.html"
+    },
+    {
+      "step": 3747515,
+      "title": "Уровни заголовков",
+      "module": 3,
+      "lesson": "HTML-заголовки",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3747515.html"
+    },
+    {
+      "step": 3747545,
+      "title": "Абзацы",
+      "module": 3,
+      "lesson": "HTML-параграфы",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3747545.html"
+    },
+    {
+      "step": 3747559,
+      "title": "Списки",
+      "module": 3,
+      "lesson": "HTML-списки",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3747559.html"
+    },
+    {
+      "step": 3754748,
+      "title": "Вложенный список",
+      "module": 3,
+      "lesson": "HTML-списки",
+      "position": 7,
+      "variants": 1,
+      "page": "pages/3754748.html"
+    },
+    {
+      "step": 3759577,
+      "title": "Список определений",
+      "module": 3,
+      "lesson": "HTML-списки",
+      "position": 12,
+      "variants": 1,
+      "page": "pages/3759577.html"
+    },
+    {
+      "step": 3747560,
+      "title": "Перенос строки",
+      "module": 3,
+      "lesson": "HTML-теги переноса",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3747560.html"
+    },
+    {
+      "step": 3763561,
+      "title": "Сохранение пробелов",
+      "module": 3,
+      "lesson": "HTML-теги переноса",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/3763561.html"
+    },
+    {
+      "step": 3747565,
+      "title": "Блочные элементы",
+      "module": 3,
+      "lesson": "HTML-блочные и строчные элементы",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3747565.html"
+    },
+    {
+      "step": 4654403,
+      "title": "Строчные элементы",
+      "module": 3,
+      "lesson": "HTML-блочные и строчные элементы",
+      "position": 2,
+      "variants": 2,
+      "page": "pages/4654403.html"
+    },
+    {
+      "step": 3795102,
+      "title": "div и span",
+      "module": 3,
+      "lesson": "HTML-блочные и строчные элементы",
+      "position": 7,
+      "variants": 2,
+      "page": "pages/3795102.html"
+    },
+    {
+      "step": 3765757,
+      "title": "Гиперссылка",
+      "module": 4,
+      "lesson": "HTML-ссылки",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3765757.html"
+    },
+    {
+      "step": 3800435,
+      "title": "Пути в ссылках",
+      "module": 4,
+      "lesson": "HTML-ссылки",
+      "position": 3,
+      "variants": 2,
+      "page": "pages/3800435.html"
+    },
+    {
+      "step": 3800939,
+      "title": "Вкладки, якоря, почта и файлы",
+      "module": 4,
+      "lesson": "HTML-ссылки",
+      "position": 5,
+      "variants": 4,
+      "page": "pages/3800939.html"
+    },
+    {
+      "step": 3765758,
+      "title": "Изображение и alt",
+      "module": 4,
+      "lesson": "HTML-изображения",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3765758.html"
+    },
+    {
+      "step": 3803069,
+      "title": "Векторная графика SVG",
+      "module": 4,
+      "lesson": "HTML-изображения",
+      "position": 3,
+      "variants": 2,
+      "page": "pages/3803069.html"
+    },
+    {
+      "step": 3803068,
+      "title": "Изображение внутри ссылки",
+      "module": 4,
+      "lesson": "HTML-изображения",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/3803068.html"
+    },
+    {
+      "step": 3801834,
+      "title": "Атрибут style",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3801834.html"
+    },
+    {
+      "step": 3803675,
+      "title": "Цвет фона",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3803675.html"
+    },
+    {
+      "step": 3803674,
+      "title": "Способы задать цвет",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 4,
+      "variants": 3,
+      "page": "pages/3803674.html"
+    },
+    {
+      "step": 3803719,
+      "title": "Семейство и размер шрифта",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 7,
+      "variants": 2,
+      "page": "pages/3803719.html"
+    },
+    {
+      "step": 3803720,
+      "title": "Выравнивание текста",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 10,
+      "variants": 1,
+      "page": "pages/3803720.html"
+    },
+    {
+      "step": 3803779,
+      "title": "Граница элемента",
+      "module": 4,
+      "lesson": "HTML-атрибут стиля",
+      "position": 12,
+      "variants": 2,
+      "page": "pages/3803779.html"
+    },
+    {
+      "step": 3801848,
+      "title": "Кнопка button",
+      "module": 4,
+      "lesson": "HTML-кнопки",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3801848.html"
+    },
+    {
+      "step": 3801910,
+      "title": "Другие варианты кнопки",
+      "module": 4,
+      "lesson": "HTML-кнопки",
+      "position": 2,
+      "variants": 2,
+      "page": "pages/3801910.html"
+    },
+    {
+      "step": 3801927,
+      "title": "Элементы формы",
+      "module": 4,
+      "lesson": "HTML-формы",
+      "position": 1,
+      "variants": 3,
+      "page": "pages/3801927.html"
+    },
+    {
+      "step": 3805423,
+      "title": "Варианты input",
+      "module": 4,
+      "lesson": "HTML-формы",
+      "position": 3,
+      "variants": 2,
+      "page": "pages/3805423.html"
+    },
+    {
+      "step": 4644436,
+      "title": "HTML и CSS",
+      "module": 5,
+      "lesson": "CSS: Подключение CSS к HTML",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/4644436.html"
+    },
+    {
+      "step": 3803513,
+      "title": "Подключение стилей",
+      "module": 5,
+      "lesson": "CSS: Подключение CSS к HTML",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3803513.html"
+    },
+    {
+      "step": 5118510,
+      "title": "Правило CSS",
+      "module": 5,
+      "lesson": "CSS: Правила и селекторы CSS",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/5118510.html"
+    },
+    {
+      "step": 4644510,
+      "title": "Селекторы",
+      "module": 5,
+      "lesson": "CSS: Правила и селекторы CSS",
+      "position": 2,
+      "variants": 2,
+      "page": "pages/4644510.html"
+    },
+    {
+      "step": 5118474,
+      "title": "Класс и идентификатор",
+      "module": 5,
+      "lesson": "CSS: Правила и селекторы CSS",
+      "position": 3,
+      "variants": 2,
+      "page": "pages/5118474.html"
+    },
+    {
+      "step": 7435971,
+      "title": "Селектор по id",
+      "module": 5,
+      "lesson": "CSS: Правила и селекторы CSS",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/7435971.html"
+    },
+    {
+      "step": 7435972,
+      "title": "Комбинации селекторов",
+      "module": 5,
+      "lesson": "CSS: Правила и селекторы CSS",
+      "position": 6,
+      "variants": 5,
+      "page": "pages/7435972.html"
+    },
+    {
+      "step": 3803515,
+      "title": "Псевдоэлементы",
+      "module": 5,
+      "lesson": "CSS: Псевдоэлементы и псевдоклассы",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3803515.html"
+    },
+    {
+      "step": 3804439,
+      "title": "Псевдоклассы",
+      "module": 5,
+      "lesson": "CSS: Псевдоэлементы и псевдоклассы",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3804439.html"
+    },
+    {
+      "step": 4645269,
+      "title": "Позиция элемента в списке",
+      "module": 5,
+      "lesson": "CSS: Псевдоэлементы и псевдоклассы",
+      "position": 3,
+      "variants": 2,
+      "page": "pages/4645269.html"
+    },
+    {
+      "step": 4645307,
+      "title": "Селекторы атрибутов",
+      "module": 5,
+      "lesson": "CSS: Псевдоэлементы и псевдоклассы",
+      "position": 4,
+      "variants": 2,
+      "page": "pages/4645307.html"
+    },
+    {
+      "step": 4645317,
+      "title": "Символы в content",
+      "module": 5,
+      "lesson": "CSS: Псевдоэлементы и псевдоклассы",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/4645317.html"
+    },
+    {
+      "step": 4645399,
+      "title": "Цвет в CSS",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - цвет и фон",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/4645399.html"
+    },
+    {
+      "step": 3803517,
+      "title": "Фон элемента",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - цвет и фон",
+      "position": 2,
+      "variants": 3,
+      "page": "pages/3803517.html"
+    },
+    {
+      "step": 4645958,
+      "title": "Радиальный градиент",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - цвет и фон",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/4645958.html"
+    },
+    {
+      "step": 3803518,
+      "title": "font-family",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - шрифты",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3803518.html"
+    },
+    {
+      "step": 3804563,
+      "title": "font-style",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - шрифты",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3804563.html"
+    },
+    {
+      "step": 3804566,
+      "title": "font-variant",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - шрифты",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3804566.html"
+    },
+    {
+      "step": 3804567,
+      "title": "font-weight",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - шрифты",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/3804567.html"
+    },
+    {
+      "step": 3804575,
+      "title": "font-size",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - шрифты",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/3804575.html"
+    },
+    {
+      "step": 3803519,
+      "title": "text-decoration",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - текст",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3803519.html"
+    },
+    {
+      "step": 3804637,
+      "title": "text-align",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - текст",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3804637.html"
+    },
+    {
+      "step": 3805697,
+      "title": "text-indent",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - текст",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3805697.html"
+    },
+    {
+      "step": 3805787,
+      "title": "text-transform",
+      "module": 5,
+      "lesson": "CSS: Свойства CSS - текст",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/3805787.html"
+    },
+    {
+      "step": 3803520,
+      "title": "Размеры и отступы блока",
+      "module": 5,
+      "lesson": "CSS: Блоки в CSS",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3803520.html"
+    },
+    {
+      "step": 4667224,
+      "title": "Анимация keyframes",
+      "module": 5,
+      "lesson": "CSS: Блоки в CSS",
+      "position": 9,
+      "variants": 2,
+      "page": "pages/4667224.html"
+    },
+    {
+      "step": 4667269,
+      "title": "Практика keyframes",
+      "module": 5,
+      "lesson": "CSS: Блоки в CSS",
+      "position": 10,
+      "variants": 1,
+      "page": "pages/4667269.html"
+    },
+    {
+      "step": 5726857,
+      "title": "Адаптивная сетка",
+      "module": 5,
+      "lesson": "CSS: Адаптивный дизайн",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/5726857.html"
+    },
+    {
+      "step": 5726914,
+      "title": "Ограничение ширины",
+      "module": 5,
+      "lesson": "CSS: Адаптивный дизайн",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/5726914.html"
+    },
+    {
+      "step": 5726948,
+      "title": "Медиазапрос",
+      "module": 5,
+      "lesson": "CSS: Адаптивный дизайн",
+      "position": 4,
+      "variants": 2,
+      "page": "pages/5726948.html"
+    },
+    {
+      "step": 4536733,
+      "title": "Скрипт на странице",
+      "module": 7,
+      "lesson": "JS: Структура",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/4536733.html"
+    },
+    {
+      "step": 4536738,
+      "title": "Строгий режим",
+      "module": 7,
+      "lesson": "JS: Структура",
+      "position": 8,
+      "variants": 1,
+      "page": "pages/4536738.html"
+    },
+    {
+      "step": 3956281,
+      "title": "Вывод в консоль",
+      "module": 7,
+      "lesson": "JS: Ввод и вывод используя консоль",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3956281.html"
+    },
+    {
+      "step": 3956282,
+      "title": "Значение переменной",
+      "module": 7,
+      "lesson": "JS: Переменные",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3956282.html"
+    },
+    {
+      "step": 3957072,
+      "title": "let и var",
+      "module": 7,
+      "lesson": "JS: Переменные",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/3957072.html"
+    },
+    {
+      "step": 4536746,
+      "title": "Область видимости let и var",
+      "module": 7,
+      "lesson": "JS: Переменные",
+      "position": 6,
+      "variants": 1,
+      "page": "pages/4536746.html"
+    },
+    {
+      "step": 4536753,
+      "title": "Константа",
+      "module": 7,
+      "lesson": "JS: Переменные",
+      "position": 7,
+      "variants": 1,
+      "page": "pages/4536753.html"
+    },
+    {
+      "step": 4536754,
+      "title": "Имена констант",
+      "module": 7,
+      "lesson": "JS: Переменные",
+      "position": 8,
+      "variants": 1,
+      "page": "pages/4536754.html"
+    },
+    {
+      "step": 3956283,
+      "title": "Тип значения",
+      "module": 7,
+      "lesson": "JS: Типы данных",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3956283.html"
+    },
+    {
+      "step": 3960409,
+      "title": "Значения разных типов",
+      "module": 7,
+      "lesson": "JS: Типы данных",
+      "position": 2,
+      "variants": 3,
+      "page": "pages/3960409.html"
+    },
+    {
+      "step": 4536750,
+      "title": "Преобразование типов",
+      "module": 7,
+      "lesson": "JS: Типы данных",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/4536750.html"
+    },
+    {
+      "step": 3956284,
+      "title": "Разбиение строки",
+      "module": 7,
+      "lesson": "JS: Разбиение строки",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3956284.html"
+    },
+    {
+      "step": 3974198,
+      "title": "Арифметические операции",
+      "module": 7,
+      "lesson": "JS: Арифметические операции",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974198.html"
+    },
+    {
+      "step": 4536761,
+      "title": "Остаток, инкремент и декремент",
+      "module": 7,
+      "lesson": "JS: Арифметические операции",
+      "position": 2,
+      "variants": 2,
+      "page": "pages/4536761.html"
+    },
+    {
+      "step": 3974199,
+      "title": "Присваивание и сравнение",
+      "module": 7,
+      "lesson": "JS: Операторы присваивания и сравнения",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3974199.html"
+    },
+    {
+      "step": 3974200,
+      "title": "Условие if",
+      "module": 7,
+      "lesson": "JS: Условное ветвление",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974200.html"
+    },
+    {
+      "step": 3974370,
+      "title": "Преобразование к boolean",
+      "module": 7,
+      "lesson": "JS: Условное ветвление",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3974370.html"
+    },
+    {
+      "step": 3974375,
+      "title": "Ветка else",
+      "module": 7,
+      "lesson": "JS: Условное ветвление",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3974375.html"
+    },
+    {
+      "step": 3974380,
+      "title": "Несколько условий",
+      "module": 7,
+      "lesson": "JS: Условное ветвление",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/3974380.html"
+    },
+    {
+      "step": 3974403,
+      "title": "Тернарный оператор",
+      "module": 7,
+      "lesson": "JS: Условное ветвление",
+      "position": 5,
+      "variants": 1,
+      "page": "pages/3974403.html"
+    },
+    {
+      "step": 3974201,
+      "title": "Логические операторы",
+      "module": 7,
+      "lesson": "JS: Логические операторы",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974201.html"
+    },
+    {
+      "step": 3974501,
+      "title": "Оператор ИЛИ",
+      "module": 7,
+      "lesson": "JS: Логические операторы",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3974501.html"
+    },
+    {
+      "step": 3974504,
+      "title": "Оператор И",
+      "module": 7,
+      "lesson": "JS: Логические операторы",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3974504.html"
+    },
+    {
+      "step": 3974507,
+      "title": "Оператор НЕ",
+      "module": 7,
+      "lesson": "JS: Логические операторы",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/3974507.html"
+    },
+    {
+      "step": 3974202,
+      "title": "Нулевое слияние",
+      "module": 7,
+      "lesson": "JS: Оператор нулевого слияния",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974202.html"
+    },
+    {
+      "step": 3974532,
+      "title": "Разница между ?? и ||",
+      "module": 7,
+      "lesson": "JS: Оператор нулевого слияния",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3974532.html"
+    },
+    {
+      "step": 3974535,
+      "title": "Скобки и приоритет",
+      "module": 7,
+      "lesson": "JS: Оператор нулевого слияния",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3974535.html"
+    },
+    {
+      "step": 3974203,
+      "title": "Цикл while",
+      "module": 7,
+      "lesson": "JS: Циклы while и for",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974203.html"
+    },
+    {
+      "step": 3977246,
+      "title": "Цикл do while",
+      "module": 7,
+      "lesson": "JS: Циклы while и for",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3977246.html"
+    },
+    {
+      "step": 3977254,
+      "title": "Цикл for",
+      "module": 7,
+      "lesson": "JS: Циклы while и for",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3977254.html"
+    },
+    {
+      "step": 3974204,
+      "title": "Конструкция switch",
+      "module": 7,
+      "lesson": "JS: Switch",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974204.html"
+    },
+    {
+      "step": 3974205,
+      "title": "Функция",
+      "module": 7,
+      "lesson": "JS: Функции",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3974205.html"
+    },
+    {
+      "step": 3977311,
+      "title": "Параметр функции",
+      "module": 7,
+      "lesson": "JS: Функции",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3977311.html"
+    },
+    {
+      "step": 3977313,
+      "title": "Локальная переменная",
+      "module": 7,
+      "lesson": "JS: Функции",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/3977313.html"
+    },
+    {
+      "step": 3977316,
+      "title": "Внешняя переменная",
+      "module": 7,
+      "lesson": "JS: Функции",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/3977316.html"
+    },
+    {
+      "step": 3982410,
+      "title": "Возврат значения",
+      "module": 7,
+      "lesson": "JS: Return",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/3982410.html"
+    },
+    {
+      "step": 3982607,
+      "title": "Что происходит после return",
+      "module": 7,
+      "lesson": "JS: Return",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/3982607.html"
+    },
+    {
+      "step": 3982411,
+      "title": "Стрелочные функции",
+      "module": 7,
+      "lesson": "JS: Стрелочные функции",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/3982411.html"
+    },
+    {
+      "step": 4536778,
+      "title": "Массив",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/4536778.html"
+    },
+    {
+      "step": 4536783,
+      "title": "Изменение массива",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/4536783.html"
+    },
+    {
+      "step": 4536782,
+      "title": "Создание массива",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 4,
+      "variants": 1,
+      "page": "pages/4536782.html"
+    },
+    {
+      "step": 4536781,
+      "title": "Методы массива",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 6,
+      "variants": 3,
+      "page": "pages/4536781.html"
+    },
+    {
+      "step": 4536788,
+      "title": "Перебор forEach",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 7,
+      "variants": 1,
+      "page": "pages/4536788.html"
+    },
+    {
+      "step": 4536795,
+      "title": "Двумерный массив",
+      "module": 7,
+      "lesson": "JS: Массивы",
+      "position": 12,
+      "variants": 1,
+      "page": "pages/4536795.html"
+    },
+    {
+      "step": 4007714,
+      "title": "Изменение DOM",
+      "module": 8,
+      "lesson": "JS: Браузерное окружение, спецификации",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/4007714.html"
+    },
+    {
+      "step": 4007703,
+      "title": "Реакция на событие",
+      "module": 8,
+      "lesson": "JS: Введение в браузерные события",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/4007703.html"
+    },
+    {
+      "step": 5810132,
+      "title": "Обработчик onclick",
+      "module": 8,
+      "lesson": "JS: Введение в браузерные события",
+      "position": 3,
+      "variants": 3,
+      "page": "pages/5810132.html"
+    },
+    {
+      "step": 5810085,
+      "title": "Объект события",
+      "module": 8,
+      "lesson": "JS: Введение в браузерные события",
+      "position": 6,
+      "variants": 7,
+      "page": "pages/5810085.html"
+    },
+    {
+      "step": 5810143,
+      "title": "Обработчики в свойствах DOM",
+      "module": 8,
+      "lesson": "JS: Введение в браузерные события",
+      "position": 9,
+      "variants": 2,
+      "page": "pages/5810143.html"
+    },
+    {
+      "step": 5810144,
+      "title": "this в обработчике",
+      "module": 8,
+      "lesson": "JS: Введение в браузерные события",
+      "position": 12,
+      "variants": 4,
+      "page": "pages/5810144.html"
+    },
+    {
+      "step": 4007704,
+      "title": "Делегирование событий",
+      "module": 8,
+      "lesson": "JS: Делегирование событий",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/4007704.html"
+    },
+    {
+      "step": 4007705,
+      "title": "Drag and Drop",
+      "module": 8,
+      "lesson": "JS: Drag'n'Drop с событиями мыши",
+      "position": 1,
+      "variants": 1,
+      "page": "pages/4007705.html"
+    },
+    {
+      "step": 5816219,
+      "title": "Порядок задач",
+      "module": 8,
+      "lesson": "JS: Drag'n'Drop с событиями мыши",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/5816219.html"
+    },
+    {
+      "step": 5816233,
+      "title": "Перенос между списками",
+      "module": 8,
+      "lesson": "JS: Drag'n'Drop с событиями мыши",
+      "position": 3,
+      "variants": 1,
+      "page": "pages/5816233.html"
+    },
+    {
+      "step": 4007706,
+      "title": "focus и blur",
+      "module": 8,
+      "lesson": "JS: Фокусировка: focus/blur",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/4007706.html"
+    },
+    {
+      "step": 4008046,
+      "title": "Фокус и проверка профиля",
+      "module": 8,
+      "lesson": "JS: Фокусировка: focus/blur",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/4008046.html"
+    },
+    {
+      "step": 4007924,
+      "title": "Событие change",
+      "module": 8,
+      "lesson": "JS: События(change, input, cut, copy, paste)",
+      "position": 1,
+      "variants": 2,
+      "page": "pages/4007924.html"
+    },
+    {
+      "step": 4008656,
+      "title": "Событие input",
+      "module": 8,
+      "lesson": "JS: События(change, input, cut, copy, paste)",
+      "position": 4,
+      "variants": 2,
+      "page": "pages/4008656.html"
+    },
+    {
+      "step": 4008666,
+      "title": "cut, copy и paste",
+      "module": 8,
+      "lesson": "JS: События(change, input, cut, copy, paste)",
+      "position": 8,
+      "variants": 1,
+      "page": "pages/4008666.html"
+    },
+    {
+      "step": 4008694,
+      "title": "Отправка формы",
+      "module": 8,
+      "lesson": "JS: Отправка формы: событие submit",
+      "position": 2,
+      "variants": 1,
+      "page": "pages/4008694.html"
+    }
+  ]
+}

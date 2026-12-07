@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3740550,"title":"HTML-документ","variants":[{"label":"Структура","html":"<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Моя страница</title>\n</head>\n<body>\n  <h1>Первый документ</h1>\n  <p>Этот текст находится внутри body.</p>\n</body>\n</html>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

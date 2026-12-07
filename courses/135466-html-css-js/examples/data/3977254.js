@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3977254,"title":"Цикл for","variants":[{"label":"Пример","html":"","css":"","js":"for (let stop = 1; stop <= 4; stop++) {\n  console.log('Остановка ' + stop);\n}","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

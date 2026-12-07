@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3763561,"title":"Сохранение пробелов","variants":[{"label":"pre","html":"<pre>Строка 1\n    Строка 2 с отступом\nСтрока 3</pre>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

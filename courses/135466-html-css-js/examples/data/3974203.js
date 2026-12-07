@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974203,"title":"Цикл while","variants":[{"label":"Пример","html":"","css":"","js":"let day = 1;\nwhile (day <= 3) {\n  console.log('День ' + day);\n  day++;\n}","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

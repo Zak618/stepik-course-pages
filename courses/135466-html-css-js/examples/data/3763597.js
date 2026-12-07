@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3763597,"title":"HTML-песочница","variants":[{"label":"Своя страница","html":"<h1>Моя первая страница</h1>\n<p>Измените этот текст и запустите код.</p>\n<ul>\n  <li>Заголовок</li>\n  <li>Абзац</li>\n  <li>Список</li>\n</ul>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":400};

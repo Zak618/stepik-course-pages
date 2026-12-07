@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536788,"title":"Перебор forEach","variants":[{"label":"Пример","html":"","css":"","js":"const cities = ['Тула', 'Псков', 'Рязань'];\ncities.forEach((city, index) => {\n  console.log(index + ': ' + city);\n});","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3801834,"title":"Атрибут style","variants":[{"label":"Встроенный стиль","html":"<p style=\"color: #2563ad; font-size: 22px;\">Стили заданы прямо в теге.</p>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

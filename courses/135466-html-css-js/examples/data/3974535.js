@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974535,"title":"Скобки и приоритет","variants":[{"label":"Пример","html":"","css":"","js":"const saved = null;\nconst total = (saved ?? 2) * 5;\nconsole.log(total);\nconsole.log((false || null) ?? 'запасное значение');","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

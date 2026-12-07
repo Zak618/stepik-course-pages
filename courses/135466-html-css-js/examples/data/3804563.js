@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3804563,"title":"font-style","variants":[{"label":"Начертание","html":"<p class=\"normal\">Обычный текст</p>\n<p class=\"italic\">Курсивный текст</p>","css":".normal { font-style: normal; }\n.italic { font-style: italic; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};
