@@ -5,6 +5,7 @@ import {examples,folder,base,version} from '../../courses/135466-html-css-js/exa
 import {heightFor} from '../go-pro-max-introduction/config.mjs';
 import {dir} from './stepik.mjs';
 import {corrections} from './corrections.mjs';
+import {cleanCaptions,restoreCaptions} from './captions.mjs';
 export const hash=text=>createHash('sha256').update(text).digest('hex');
 export const escape=text=>String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 export function oldRanges(text){
@@ -25,12 +26,13 @@ export function transform(text,step,iframe){
   if(!ranges.length){const footer=result.lastIndexOf('<p style="text-align:right;">');result=footer<0?result+iframe:result.slice(0,footer)+iframe+result.slice(footer);}
   const applied=[];
   for(const [before,after] of corrections[step]||[]){if(!result.includes(before)){assert.ok(result.includes(after),'Missing correction '+step+' '+before);continue;}result=result.replace(before,after);applied.push({before,after});}
+  const captions=cleanCaptions(result);
   // Reconstruct the original native material exactly, with only recorded corrections undone.
-  let preserved=result.replace(iframe,'');
+  let preserved=restoreCaptions(captions.text,captions.edits).replace(iframe,'');
   for(const {before,after} of [...applied].reverse())preserved=preserved.replace(after,before);
   const native=ranges.reduceRight((body,range)=>body.slice(0,range.start)+body.slice(range.end),text);
   assert.equal(preserved.trim(),native.trim(),'Native theory was changed outside approved corrections '+step);
-  return {text:result,oldExamples:old.length,corrections:applied,nativeHash:hash(native)};
+  return {text:captions.text,oldExamples:old.length,corrections:applied,captions:captions.edits,nativeHash:hash(native)};
 }
 const snapshot=JSON.parse(await readFile(dir+'/release-before.json','utf8'));
 assert.equal(new Set(examples.map(x=>x.step)).size,examples.length);
