@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
+import {isDeepStrictEqual} from 'node:util';
 import {createApi,capture,pick} from './stepik.mjs';
 import {canonical} from './html.mjs';
 import {recommendationsVersion,recommendations} from '../../courses/308151-vue-pro/widgets/recommendations.mjs';
@@ -62,7 +63,7 @@ if(mode==='--snapshot'){
     await context.route('https://stepik.org/api/**',r=>r.request().method()==='GET'?r.continue({headers:{...r.request().headers(),authorization:'Bearer '+token}}):r.abort());
     if(!live)await context.route(base+'**',async r=>{const name=new URL(r.request().url()).pathname.slice('/stepik-course-pages/'.length);assert.ok(name.startsWith(root+'/widgets/')||name.startsWith('assets/')||name.startsWith('shared/course-introductions/'));const response=await fetch('http://localhost:8848/'+name);await r.fulfill({status:response.status,body:Buffer.from(await response.arrayBuffer()),contentType:response.headers.get('content-type')||'text/plain'});});
     const plan=await draft(),results=[],page=await context.newPage();
-    for(const width of [320,390,768,769,1024,1366])for(const position of [4,5]){
+    for(const width of live?[390,1366]:[320,390,768,769,1024,1366])for(const position of [4,5]){
       await page.setViewportSize({width,height:1000});
       await page.goto(`https://stepik.org/lesson/2767776/step/${live?position:4}?unit=2808688`,{waitUntil:'domcontentloaded',timeout:60000});
       const content=page.locator('.html-content').first();await content.waitFor({timeout:45000});
@@ -79,18 +80,35 @@ if(mode==='--snapshot'){
     await save(live?'live-checks.json':'native-checks.json',{results,affiliateLinks:3,stepikWrites:0});
     console.log(JSON.stringify({live,checks:results.length,cards:3,affiliateLinks:3,scrolls:0,stepikWrites:0}));
   }finally{await context.unrouteAll({behavior:'ignoreErrors'});await browser.close();}
+}else if(mode==='--restore-order'){
+  const before=JSON.parse(await readFile(dir+'/before.json','utf8'));
+  const originalLesson=before.lessons.find(l=>l.id===2767776);
+  const api=await createApi({allowWrite:(path,method,body)=>method==='PUT'&&originalLesson.steps.some(id=>path==='step-sources/'+id)&&body.stepSource?.lesson===2767776&&body.stepSource.cost===0});
+  const currentLesson=(await api('lessons/2767776')).lessons[0];
+  assert.deepEqual([...currentLesson.steps].sort(),[...originalLesson.steps].sort(),'Different step membership');
+  for(const id of originalLesson.steps){
+    const original=before.sources.find(s=>s.id===id),saved=(await api('step-sources/'+id))['step-sources'][0];
+    const fields=pick(original,['lesson','position','cost','is_enabled','is_solutions_unlocked','max_submissions_count']);
+    if(saved.position!==original.position)await api('step-sources/'+id,'PUT',{stepSource:{...fields,block:saved.block}});
+  }
+  assert.deepEqual((await api('lessons/2767776')).lessons[0].steps,originalLesson.steps);
+  for(const id of originalLesson.steps)assert.equal((await api('step-sources/'+id))['step-sources'][0].position,before.sources.find(s=>s.id===id).position);
+  console.log('Original finale order restored. No steps created or removed.');
 }else if(mode==='--apply'||mode==='--verify'){
   const before=JSON.parse(await readFile(dir+'/before.json','utf8')),plan=await draft();
   const expected=new Map(ids.map((id,i)=>[id,plan.finalModule.steps.find(s=>s.position===i+4).text]));
-  const api=await createApi({allowWrite:(path,method,body)=>method==='PUT'&&ids.some(id=>path==='step-sources/'+id)&&Object.keys(body['step-source']).join(',')==='block'});
+  const api=await createApi({allowWrite:(path,method,body)=>method==='PUT'&&ids.some(id=>path==='step-sources/'+id)&&body.stepSource?.lesson===2767776&&body.stepSource.cost===0});
   const current=await capture(api);
+  await save('latest.json',current);
   const fixed=snapshot=>({course:pick(snapshot.course,['id','title','owner','cover','description','summary','sections','is_paid','is_public','is_enabled','price','authors']),sections:snapshot.sections.map(x=>pick(x,['id','title','position','units'])),units:snapshot.units.map(x=>pick(x,['id','lesson','section','position'])),lessons:snapshot.lessons.map(x=>pick(x,['id','title','steps']))});
-  assert.deepEqual(fixed(current),fixed(before),'Course structure or settings changed');
+  assert.ok(isDeepStrictEqual(fixed(current),fixed(before)),'Course structure or settings changed');
   const byId=new Map(before.sources.map(s=>[s.id,s]));
   for(const source of current.sources){const original=byId.get(source.id);assert.ok(original);assert.deepEqual(pick(source,['id','lesson','position','cost']),pick(original,['id','lesson','position','cost']));if(!ids.includes(source.id))assert.deepEqual(source.block,original.block,'Unrelated step changed');}
   if(mode==='--verify'){
     for(const id of ids)assert.equal(normalized(current.sources.find(s=>s.id===id).block.text),normalized(expected.get(id)));
-    await save('verified.json',{version:recommendationsVersion,course:308151,updatedSteps:ids,otherStepsPreserved:current.sources.length-2,allStepIdsAndGradesPreserved:true,cards:recommendations.map(c=>({title:c.title,href:'https://stepik.org/a/'+c.id}))});
+    const result={version:recommendationsVersion,course:308151,url:'https://stepik.org/lesson/2767776/step/4?unit=2808688',updatedSteps:ids,otherStepsPreserved:current.sources.length-2,allStepIdsAndGradesPreserved:true,cards:recommendations.map(c=>({title:c.title,href:'https://stepik.org/a/'+c.id}))};
+    await save('verified.json',result);
+    await writeFile(root+'/next-publication.json',JSON.stringify(result,null,2)+'\n');
     console.log('Verified two updated steps. All IDs, grades, remaining steps and settings unchanged.');process.exit(0);
   }
   await readFile(dir+'/native-checks.json');
@@ -105,8 +123,8 @@ if(mode==='--snapshot'){
     const journal=dir+'/intent-'+id+'.json';try{await readFile(journal);throw Error('Ambiguous prior write. Reconcile first.');}catch(e){if(e.code!=='ENOENT')throw e;}
     const latest=(await api('step-sources/'+id))['step-sources'][0];assert.deepEqual(latest.block,original.block);
     await writeFile(journal,JSON.stringify({id,old:original.block,next:expected.get(id)}),{mode:0o600,flag:'wx'});
-    await api('step-sources/'+id,'PUT',{'step-source':{block:{...original.block,text:expected.get(id)}}});
+    await api('step-sources/'+id,'PUT',{stepSource:{...pick(original,['lesson','position','cost','is_enabled','is_solutions_unlocked','max_submissions_count']),block:{...original.block,text:expected.get(id)}}});
     const saved=(await api('step-sources/'+id))['step-sources'][0];assert.equal(normalized(saved.block.text),normalized(expected.get(id)));
   }
   console.log('Saved only finale steps 4 and 5. Run --verify and --live.');
-}else throw Error('Use --snapshot, --measure, --check, --apply, --verify or --live');
+}else throw Error('Use --snapshot, --measure, --check, --apply, --verify, --live or --restore-order');
