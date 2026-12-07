@@ -46,6 +46,20 @@ node scripts/html-css-js/publish.mjs --check
 
 Публикация сохраняет ID, позиции, баллы, задания, ссылки и теорию вне заменяемых примеров. Исправления пояснений перечислены в `scripts/html-css-js/corrections.mjs`. Перед записью сохраняется журнал. Если запрос оборвался, следующий запуск сначала читает состояние Stepik.
 
+## Подписи в тексте Stepik
+
+Правила в `scripts/html-css-js/captions.mjs` убирают отдельные строки «Пример:» и лишние значки, сохраняют смысловые подзаголовки и не заменяют это слово в объяснениях или коде. Общая сборка применяет те же правила, поэтому подписи не возвращаются.
+
+Отдельное обновление подписей не меняет интерактивные страницы.
+
+```sh
+node scripts/html-css-js/publish-captions.mjs --snapshot
+node scripts/html-css-js/check-captions.mjs
+node scripts/html-css-js/check-caption-browser.mjs
+node scripts/html-css-js/publish-captions.mjs --apply
+node scripts/html-css-js/check-caption-browser.mjs --live
+```
+
 ## Песочница
 
 Код выполняется в отдельном непривилегированном iframe без доступа к родительской странице и сетевым запросам. Формы не отправляют данные. Для ссылок и скачивания разрешения включены только там, где это тема примера.
