@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536750,"title":"Преобразование типов","variants":[{"label":"Пример","html":"","css":"","js":"const text = '42';\nconsole.log(Number(text) + 8);\nconsole.log(String(15));\nconsole.log(Boolean(''));\nconsole.log(Boolean('0'));","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

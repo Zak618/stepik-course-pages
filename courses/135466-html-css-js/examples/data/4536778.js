@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536778,"title":"Массив","variants":[{"label":"Пример","html":"","css":"","js":"const cities = ['Тула', 'Казань', 'Псков'];\nconsole.log(cities[0]);\nconsole.log(cities[2]);\nconsole.log(cities.length);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

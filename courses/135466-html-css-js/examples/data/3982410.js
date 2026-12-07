@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3982410,"title":"Возврат значения","variants":[{"label":"Пример","html":"","css":"","js":"function getTotal(price, count) {\n  return price * count;\n}\nconst total = getTotal(900, 3);\nconsole.log(total);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

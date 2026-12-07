@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3759577,"title":"Список определений","variants":[{"label":"dl, dt и dd","html":"<dl>\n  <dt>HTML</dt>\n  <dd>Разметка страницы.</dd>\n  <dt>CSS</dt>\n  <dd>Оформление страницы.</dd>\n</dl>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

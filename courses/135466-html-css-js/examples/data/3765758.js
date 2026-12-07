@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3765758,"title":"Изображение и alt","variants":[{"label":"Изображение","html":"<img src=\"../assets/landscape.svg\" alt=\"Горы и озеро\" width=\"240\">","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

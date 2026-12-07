@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3765757,"title":"Гиперссылка","variants":[{"label":"Переход по ссылке","html":"<a href=\"https://example.org\" target=\"_blank\" rel=\"noopener noreferrer\">Открыть пример сайта</a>","css":"","js":"","id":"1"}],"popups":true,"drag":false,"previewHeight":260};

@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3803513,"title":"Подключение стилей","variants":[{"label":"Встроенный CSS","html":"<h2>Наши маршруты</h2>\n<p>Эти стили относятся к текущей странице.</p>","css":"h2 { color: #7461ad; }\np { font-size: 18px; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

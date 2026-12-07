@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":5118510,"title":"Правило CSS","variants":[{"label":"Селектор и объявления","html":"<p>Обычный абзац</p>\n<p class=\"notice\">Изменяем только notice.</p>","css":".notice {\n  color: #7253a6;\n  background: #f0eafa;\n  padding: 18px;\n}","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

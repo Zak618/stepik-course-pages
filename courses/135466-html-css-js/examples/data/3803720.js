@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3803720,"title":"Выравнивание текста","variants":[{"label":"text-align","html":"<p style=\"text-align: left;\">По левому краю</p>\n<p style=\"text-align: center;\">По центру</p>\n<p style=\"text-align: right;\">По правому краю</p>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974501,"title":"Оператор ИЛИ","variants":[{"label":"Пример","html":"","css":"","js":"const nickname = '';\nconst name = 'Анна';\nconsole.log(nickname || name || 'Гость');\nconsole.log(0 || 100);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

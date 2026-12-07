@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536753,"title":"Константа","variants":[{"label":"Пример","html":"","css":"","js":"const ticketPrice = 1200;\nconst ticketCount = 3;\nconsole.log(ticketPrice * ticketCount);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

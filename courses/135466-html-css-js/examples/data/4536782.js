@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536782,"title":"Создание массива","variants":[{"label":"Пример","html":"","css":"","js":"const empty = [];\nconst distances = [120, 80, 140];\nconsole.log(empty.length);\nconsole.log(distances);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

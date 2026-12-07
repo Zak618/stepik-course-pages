@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974370,"title":"Преобразование к boolean","variants":[{"label":"Пример","html":"","css":"","js":"console.log(Boolean(0));\nconsole.log(Boolean(''));\nconsole.log(Boolean('текст'));\nconsole.log(Boolean(12));","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

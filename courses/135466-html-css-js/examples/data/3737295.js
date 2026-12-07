@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3737295,"title":"Текст и его разметка","variants":[{"label":"Заголовок и абзац","html":"<h1>Поездка к морю</h1>\n<p>Билеты уже куплены.</p>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

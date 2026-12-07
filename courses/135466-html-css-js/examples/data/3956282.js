@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3956282,"title":"Значение переменной","variants":[{"label":"Пример","html":"","css":"","js":"let tickets = 2;\nconsole.log(tickets);\ntickets = tickets + 1;\nconsole.log(tickets);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

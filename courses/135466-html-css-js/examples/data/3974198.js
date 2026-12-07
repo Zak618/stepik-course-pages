@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974198,"title":"Арифметические операции","variants":[{"label":"Пример","html":"","css":"","js":"const budget = 9000;\nconst days = 3;\nconsole.log(budget / days);\nconsole.log(1200 * 2);\nconsole.log(5000 - 1700);\nconsole.log(800 + 350);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

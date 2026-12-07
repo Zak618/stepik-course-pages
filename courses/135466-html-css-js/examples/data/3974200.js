@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974200,"title":"Условие if","variants":[{"label":"Пример","html":"","css":"","js":"const temperature = 27;\nif (temperature > 25) {\n  console.log('Возьмите воду');\n}","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

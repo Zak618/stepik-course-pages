@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974202,"title":"Нулевое слияние","variants":[{"label":"Пример","html":"","css":"","js":"const savedCount = null;\nconst count = savedCount ?? 1;\nconsole.log(count);\nconsole.log(0 ?? 10);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

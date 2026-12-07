@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3803675,"title":"Цвет фона","variants":[{"label":"background-color","html":"<div style=\"background-color: #eee9ff; padding: 24px;\">\n  Цвет фона задаёт background-color.\n</div>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

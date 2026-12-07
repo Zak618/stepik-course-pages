@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3977316,"title":"Внешняя переменная","variants":[{"label":"Пример","html":"","css":"","js":"let city = 'Тула';\nfunction showCity() {\n  console.log(city);\n}\nshowCity();\ncity = 'Калуга';\nshowCity();","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

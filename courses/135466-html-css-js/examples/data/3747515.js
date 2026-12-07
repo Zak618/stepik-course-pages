@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3747515,"title":"Уровни заголовков","variants":[{"label":"h1–h6","html":"<h1>Путешествие в Казань</h1>\n<h2>Маршрут</h2>\n<h3>Суббота</h3>\n<h4>Утро</h4>\n<h5>Кофейня</h5>\n<h6>Техническая заметка</h6>","css":"","js":"","id":"1"}],"previewHeight":490,"drag":false};

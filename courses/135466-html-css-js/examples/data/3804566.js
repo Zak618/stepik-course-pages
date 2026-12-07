@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3804566,"title":"font-variant","variants":[{"label":"Малые прописные","html":"<p class=\"caps\">Путешествие начинается</p>","css":" .caps { font-variant: small-caps; font-size: 24px; }","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

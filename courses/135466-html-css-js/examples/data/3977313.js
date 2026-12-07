@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3977313,"title":"Локальная переменная","variants":[{"label":"Пример","html":"","css":"","js":"function showCost() {\n  const price = 1200;\n  console.log(price);\n}\nshowCost();\nconsole.log(typeof price);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

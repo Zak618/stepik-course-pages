@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974507,"title":"Оператор НЕ","variants":[{"label":"Пример","html":"","css":"","js":"const isOpen = false;\nconsole.log(!isOpen);\nconsole.log(!!'поездка');\nconsole.log(!0);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

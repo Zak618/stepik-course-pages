@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536783,"title":"Изменение массива","variants":[{"label":"Пример","html":"","css":"","js":"const items = ['паспорт', 'зарядка'];\nitems[1] = 'билет';\nconsole.log(items);\nconsole.log(items.length);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

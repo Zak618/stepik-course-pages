@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3977246,"title":"Цикл do while","variants":[{"label":"Пример","html":"","css":"","js":"let attempts = 0;\ndo {\n  console.log('Попытка ' + attempts);\n  attempts++;\n} while (attempts < 0);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

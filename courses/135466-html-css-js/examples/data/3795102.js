@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3795102,"title":"div и span","variants":[{"label":"Контейнер div","html":"<div>Маршрут на субботу</div>\n<div>Бюджет 24 000 ₽</div>","css":"","js":"","id":"1"},{"label":"Часть строки","html":"<p>Доход <span style=\"color: #2563ad\">24 000 ₽</span> за месяц.</p>","css":"","js":"","id":"2"}],"drag":false,"previewHeight":260};

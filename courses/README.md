@@ -19,7 +19,7 @@
 | HTML CSS (lite) | [177582-html-css-lite](177582-html-css-lite/introduction/README.md) |
 | HTML CSS (pro) | [170115-html-css-pro](170115-html-css-pro/introduction/README.md) |
 | JavaScript (lite) | [158971-javascript-lite](158971-javascript-lite/introduction/README.md) |
-| HTML CSS JS | [135466-html-css-js](135466-html-css-js/introduction/README.md) |
+| HTML CSS JS | [135466-html-css-js](135466-html-css-js/README.md) |
 | Python Exclusive: путешествие по Уралу | [300361-python-ural](300361-python-ural/introduction/README.md) |
 | Python Exclusive: от Калининграда до Казани | [300153-python-kaliningrad-kazan](300153-python-kaliningrad-kazan/introduction/README.md) |
 | C#: Основы LINQ | [290330-csharp-linq](290330-csharp-linq/introduction/README.md) |

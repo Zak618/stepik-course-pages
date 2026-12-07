@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3956283,"title":"Тип значения","variants":[{"label":"Пример","html":"","css":"","js":"const city = 'Тула';\nconst distance = 180;\nconst paid = true;\nconsole.log(typeof city);\nconsole.log(typeof distance);\nconsole.log(typeof paid);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

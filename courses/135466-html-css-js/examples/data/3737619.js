@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3737619,"title":"Вложенные теги","variants":[{"label":"Перенос строки","html":"<p>Привет,<br>мир!</p>","css":"","js":"","id":"1"},{"label":"Жирное слово","html":"<p>Привет, <b>мир!</b></p>","css":"","js":"","id":"2"}],"drag":false,"previewHeight":260};

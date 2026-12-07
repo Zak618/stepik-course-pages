@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4645958,"title":"Радиальный градиент","variants":[{"label":"Круговой градиент","html":"<div class=\"glow\"></div>","css":".glow {\n  height: 190px;\n  border-radius: 18px;\n  background: radial-gradient(circle at 30% 35%, #fff4ce, #c6b5e8 45%, #879bb9);\n}","js":"","id":"1"}],"defaultLanguage":"css","drag":false,"previewHeight":260};

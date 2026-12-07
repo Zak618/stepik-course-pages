@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3747560,"title":"Перенос строки","variants":[{"label":"br","html":"<p>Первый ряд<br>Второй ряд<br>Третий ряд</p>","css":"","js":"","id":"1"}],"drag":false,"previewHeight":260};

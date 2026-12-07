@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":4536738,"title":"Строгий режим","variants":[{"label":"Пример","html":"","css":"","js":"'use strict';\nconst destination = 'Казань';\nconsole.log(destination);","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};

@@ -1,0 +1,1 @@
+window.INTERACTIVE_EXAMPLE={"step":3974375,"title":"Ветка else","variants":[{"label":"Пример","html":"","css":"","js":"const hasTicket = false;\nif (hasTicket) {\n  console.log('Можно проходить');\n} else {\n  console.log('Сначала купите билет');\n}","id":"1"}],"presentation":"console","defaultLanguage":"js","drag":false,"previewHeight":260};
