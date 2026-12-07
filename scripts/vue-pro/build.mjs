@@ -4,13 +4,14 @@ import assert from 'node:assert/strict';
 import {intro, finale} from '../../courses/308151-vue-pro/content.mjs';
 import {widgets} from '../../courses/308151-vue-pro/widgets/markup.mjs';
 import {heightFor} from '../go-pro-max-introduction/config.mjs';
+import {renderRecommendations,recommendationsVersion} from '../../courses/308151-vue-pro/widgets/recommendations.mjs';
 const root = 'courses/308151-vue-pro';
 const privateDir = '.local-publication/vue-pro-draft-20261204';
 const snapshot = JSON.parse(await readFile(privateDir + '/snapshot.json', 'utf8'));
 assert.equal(snapshot.course.id, 308151);
 assert.equal(snapshot.sections.length, 12);
 const e = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const heights = {welcome:540,assembly:480, telegram:214, journey:390, api:180, map:840, recommendations:850};
+const heights = {welcome:540,assembly:480, telegram:214, journey:390, api:180, map:840, recommendations:1400};
 const version = 'vue-pro-20261204-3';
 let layout;
 try {layout = JSON.parse(await readFile(privateDir + '/layout.json','utf8'));} catch (error) {if (error.code !== 'ENOENT') throw error;}
@@ -24,7 +25,8 @@ function text(block, base) {
     const samples = layout?.frames[name];
     const height = samples ? Math.max(...samples.map(s => s.height)) : heights[name];
     const dynamic = samples ? `height:${heightFor(samples)};` : '';
-    return `<iframe title="${e({welcome:'Добро пожаловать на Vue (pro)',assembly:'Сборка Vue-приложения',telegram:'Telegram',journey:'Путь проекта',api:'Путь запроса',map:'Карта курсов',recommendations:'Курсы для продолжения'}[name])}" src="${base}${root}/widgets/${name}.html?v=${version}" width="100%" height="${height}" scrolling="no" style="width:100%;border:0;${dynamic}margin:0 0 22px;"></iframe>`;
+    const frameVersion=name==='recommendations'?recommendationsVersion:version;
+    return `<iframe title="${e({welcome:'Добро пожаловать на Vue (pro)',assembly:'Сборка Vue-приложения',telegram:'Telegram',journey:'Путь проекта',api:'Путь запроса',map:'Карта курсов',recommendations:'Курсы для продолжения'}[name])}" src="${base}${root}/widgets/${name}.html?v=${frameVersion}" width="100%" height="${height}" scrolling="no" style="width:100%;border:0;${dynamic}margin:0 0 22px;"></iframe>`;
   }
   if (block.link) return `<p style="font-size:17px;margin:0 0 25px;text-align:center;"><a href="${e(block.link.href)}" target="_blank" rel="noopener noreferrer" style="color:#257857;">${e(block.link.text)}</a></p>`;
   if (block.items) return block.items.map(([label, body], i) => `<table style="width:100%;border:0;margin:0 0 18px;"><tbody><tr><td style="width:36px;padding:0 12px 0 0;border:0;color:#4b9b73;font-size:15px;">${String(i + 1).padStart(2,'0')}</td><td style="border:0;padding:0;"><p style="font-size:18px;color:#294b3b;margin:0 0 7px;"><strong>${e(label)}</strong></p><p style="font-size:17px;color:#5b7065;margin:0 0 15px;">${e(body)}</p></td></tr></tbody></table>`).join('');
@@ -68,16 +70,7 @@ welcome = welcome.replace('<head>','<head><base href="../../../">')
 // Preserve the common welcome, but let its intrinsic content determine frame height.
 welcome = welcome.replace('</head>','<style>body{min-width:0!important}.embedded body:not([data-page])>.page{height:auto;min-height:0}.embedded .hero{height:auto;min-height:0;padding:32px 20px}.intro{animation-name:none!important;opacity:1!important}.embedded .intro h1{font-size:clamp(34px,6.4vw,70px)}.embedded .course-name{font-size:clamp(34px,6.4vw,70px)}</style></head>');
 await writeFile(root + '/widgets/welcome.html',welcome.replace(/^[\t ]+$/gm,''));
-const recommendations = [
-  {id:305734,tag:'Серверная разработка',text:'Хотите написать не только интерфейс, но и сервер? В Go-шечке Pro MAX есть Go, PostgreSQL и работа над сервисом доставки целиком.',note:'Часть Vue, Git и Docker будет знакома. Сначала сравните программу с уже пройденными темами.'},
-  {id:200517,tag:'Интерфейсы на React',text:'В React (pro) будете делать интерфейсы на React. Можно сравнить работу компонентов и состояния с тем, что вы изучили во Vue.',note:'Это отдельное направление, а не обязательное продолжение Vue. Перед покупкой посмотрите программу и требования.'},
-];
-const cards = recommendations.map(item => {
-  const course = snapshot.recommendations.find(c => c.id === item.id);
-  assert.ok(course?.is_public);
-  return `<article class="recommendation"><div class="recommendation-top"><img src="../../../assets/course-covers/${item.id}.png" alt="" width="64" height="64"><div><small>${e(item.tag)}</small><h2>${e(course.title)}</h2></div></div><p>${e(item.text)}</p><p class="overlap">${e(item.note)}</p><a href="https://stepik.org/a/${item.id}" target="_blank" rel="noopener noreferrer">Посмотреть программу ↗</a></article>`;
-}).join('');
-await writeFile(root + '/widgets/recommendations.html',`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="recommendations.css?v=${version}"><link rel="icon" href="data:,"><title>Продолжение после Vue</title></head><body><main>${cards}</main></body></html>`);
+await writeFile(root + '/widgets/recommendations.html',renderRecommendations());
 let map = await readFile('shared/course-introductions/templates/map.html','utf8');
 map = map.replace('<head>','<head><base href="../../../">');
 map = map.replaceAll('assets/go-mini-intro.css','shared/course-introductions/base.css').replaceAll('assets/go-mini-embed.css','shared/course-introductions/embedded.css').replaceAll('assets/go-mini-embed.js','shared/course-introductions/embedded.js').replaceAll('assets/go-mini-intro.js','shared/course-introductions/interactions.js');

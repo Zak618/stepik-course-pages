@@ -60,7 +60,7 @@ try {
       all.push({width:viewport,height});
     }
     frames[name] = all.filter((p,i) => !i || i===all.length-1 || p.height!==all[i-1].height || p.height!==all[i+1].height);
-    assert.ok(frames[name].every(p => p.height < 900));
+    assert.ok(frames[name].every(p => p.height < (name==='recommendations'?1500:900)));
   }
   await writeFile(dir + '/layout.json',JSON.stringify({nativeWidths,measurements,frames,stepikWrites:0},null,2),{mode:0o600});
   console.log(JSON.stringify({nativeWidths:nativeWidths.length,panels:names.length,ranges:Object.fromEntries(Object.entries(frames).map(([key,value]) => [key,[Math.min(...value.map(p=>p.height)),Math.max(...value.map(p=>p.height))]])),stepikWrites:0}));
