@@ -40,6 +40,14 @@ try{
         checks.push({id,width,...metrics});
         if([5810132,4667224].includes(id)&&[390,1366].includes(width))await page.screenshot({path:dir+'/checks/'+(live?'live':'native')+'-'+id+'-'+width+'.png'});
       }
+      if(live&&id===5810132){
+        const result=frame.childFrames()[0];await result.locator('button').click();await page.waitForTimeout(100);
+        assert.equal(await result.locator('#message').innerText(),'Кнопка была нажата!');
+      }
+      if(live&&id===4008694){
+        const result=frame.childFrames()[0];await result.locator('[name=username]').fill('Анна');await result.locator('[name=password]').fill('fictional');await result.locator('button').click();await page.waitForTimeout(100);
+        assert.equal(await result.locator('#message').innerText(),'Здравствуйте, Анна!');assert.equal(await result.evaluate(()=>location.href),'about:srcdoc');
+      }
     }
     await writeFile(dir+'/checks/'+(live?'live':'native')+'.json',JSON.stringify({checks,blockedWrites,stepikWrites:0},null,2),{mode:0o600});
     console.log(JSON.stringify({checks:checks.length,live,blockedWrites,stepikWrites:0}));

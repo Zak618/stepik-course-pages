@@ -13,7 +13,8 @@ assert.equal(plan.version,version);
 const planned=new Map(plan.steps.map(x=>[x.step,x])),originals=new Map(before.sources.map(x=>[x.id,x]));
 const pick=(value,keys)=>Object.fromEntries(keys.map(key=>[key,value[key]]));
 const structural=['lesson','position','cost','is_enabled','is_solutions_unlocked','max_submissions_count'];
-const normalized=html=>canonical(html).replace(/\s+/g,' ').trim();
+// Stepik decodes existing &nbsp; entities when saving native lesson HTML.
+const normalized=html=>canonical(html).replaceAll('&nbsp;','\u00a0').replace(/\s+/g,' ').trim();
 const hash=value=>createHash('sha256').update(value).digest('hex');
 const save=(name,data)=>writeFile(dir+'/'+name+'.json',JSON.stringify(data,null,2),{mode:0o600});
 const api=mode==='--hosting'?null:await createApi({allowWrite:(path,method,body)=>{
@@ -64,7 +65,7 @@ for(const change of plan.steps){
   const saved=(await api('step-sources/'+change.step))['step-sources'][0];
   await save('saved-'+change.step,saved);
   assert.deepEqual(pick(saved,structural),pick(original,structural));
-  assert.equal(normalized(saved.block.text),normalized(change.text),'Saved text differs '+change.step);
+  assert.equal(hash(normalized(saved.block.text)),hash(normalized(change.text)),'Saved text differs '+change.step);
   await appendFile(dir+'/writes.jsonl',JSON.stringify({step:change.step,phase:'verified',at:new Date().toISOString()})+'\n',{mode:0o600});written++;
   if(written%10===0)console.log('Saved '+written+' steps');
 }
