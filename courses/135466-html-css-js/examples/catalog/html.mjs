@@ -17,7 +17,7 @@ e(3747565,'Блочные элементы',[v('Новая строка','<div>�
 e(4654403,'Строчные элементы',[v('Часть абзаца','<p>Цена <strong>1200 ₽</strong>, <em>со скидкой</em>.</p>'),v('Ссылка в тексте','<p>Откройте <a href="#details">подробности</a> поездки.</p>\n<p id="details">Поезд отправляется в 09:30.</p>')]),
 e(3795102,'div и span',[v('Контейнер div','<div>Маршрут на субботу</div>\n<div>Бюджет 24 000 ₽</div>'),v('Часть строки','<p>Доход <span style="color: #2563ad">24 000 ₽</span> за месяц.</p>')]),
 e(3765757,'Гиперссылка',[v('Переход по ссылке','<a href="https://example.org" target="_blank" rel="noopener noreferrer">Открыть пример сайта</a>')],{popups:true}),
-e(3800435,'Пути в ссылках',[v('Полный адрес','<a href="https://example.org/about" target="_blank" rel="noopener noreferrer">Абсолютный адрес</a>'),v('Относительный путь','<a href="../assets/destination.html" target="_blank" rel="noopener noreferrer">Соседняя страница</a>')],{popups:true}),
+e(3800435,'Пути в ссылках',[v('Полный адрес','<a href="https://example.org/" target="_blank" rel="noopener noreferrer">Абсолютный адрес</a>'),v('Относительный путь','<a href="../assets/destination.html" target="_blank" rel="noopener noreferrer">Соседняя страница</a>')],{popups:true}),
 e(3800939,'Вкладки, якоря, почта и файлы',[
 v('Новая вкладка','<a href="https://example.org" target="_blank" rel="noopener noreferrer">Открыть справку</a>'),
 v('Якорь','<a href="#section2">Перейти к разделу 2</a>\n<div style="height: 180px">Раздел 1</div>\n<h3 id="section2">Раздел 2</h3>\n<p>Ссылка переместила нас сюда.</p>'),
