@@ -1,0 +1,19 @@
+/* Query text and complete results live in native Stepik disclosures. This
+   frame contains only the controls and their visual consequence. */
+.lab .query,.lab .result-label,.lab .result,.lab .table-shell,.lab .note,.lab .caption{display:none!important}
+.lab{min-height:0!important;padding:14px!important;display:block!important}
+.lab>.stage,.lab>.visual{margin:10px 0 0!important;min-height:0!important}
+.lab>.control{margin-bottom:10px}.lab>label{margin-bottom:6px}
+.lab select{padding:9px 6px;font-size:13px}
+.lab .source{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.lab .trail{display:none}.lab .formula{padding-bottom:12px}
+.lab .stage:has(.text-pair){display:block}.lab .text-pair{padding:7px 0}
+.lab .join-board .column{gap:6px}.lab .node{padding:7px 6px;font-size:12px}
+.lab .stage:has(.bucket){grid-template-columns:repeat(2,minmax(0,1fr))}
+.lab .bucket{padding:9px}.lab .bucket strong{font-size:12px}
+.lab .stage:has(.calendar-cards){min-height:0}
+.lab .calendar{box-shadow:none;font-size:12px;padding:8px}
+.lab .answer-orb{padding:10px 16px}.lab .answer-orb strong{font-size:23px}
+.lab .pill{padding:6px 8px;font-size:12px}.lab .stage{gap:8px}
+.lab .cross-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:650px){.lab .source{grid-template-columns:repeat(4,minmax(0,1fr))}.lab .stage:has(.bucket){grid-template-columns:repeat(3,minmax(0,1fr))}}

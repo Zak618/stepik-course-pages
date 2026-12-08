@@ -1,0 +1,23 @@
+<p style="color:#302b39; font-size:18px;">Представим, что покупателю нужны пять мониторов. На экране таблица магазина техники, и в ней всего четыре строки. Это ещё не значит, что товара не хватит. Давайте найдём остаток мониторов и проверим, можно ли собрать заказ. Заодно разберёмся, что именно описывает одна строка.</p>
+
+<p style="color:#302b39; font-size:18px;">Откроем таблицу <code style="color:#7952bd;">products</code>. Это английское название товаров. Здесь четыре строки, но мониторов на складе не четыре. Найдите «Монитор» и посмотрите в столбец <code style="color:#7952bd;">stock</code>. Там стоит 7, так что пяти штук хватит. Одна запись описывает товар, а количество его штук хранится внутри этой записи.</p>
+
+<p style="color:#302b39; font-size:18px;">Теперь попробуйте нажать на цену клавиатуры или на название кабеля. Выбранные строка и столбец подсветятся. Так будет видно, откуда взялось значение внизу.</p>
+
+<p><iframe height="410" scrolling="no" src="https://zak618.github.io/stepik-course-pages/courses/307551-bad-sql-good-sql/modules/01-first-query/tables/embeds/cells.html?v=tables-white-v1" style="background:#ffffff; border:0;" width="100%"></iframe></p>
+
+<p style="font-size:18px;color:#352b45;margin:0 0 20px;">Посмотрите на строку с <code style="color:#7952bd;background-color:#faf6ff;">id</code> 101. В ней название «Монитор», цена 18990.00 и остаток 7. Все эти клетки рассказывают об одном товаре. Строку ещё называют записью. Если перепутать её клетки с соседней строкой, цена монитора легко превратится в цену клавиатуры.</p>
+
+<p style="font-size:18px;color:#352b45;margin:0 0 20px;">Столбец, наоборот, хранит один вид сведений для разных товаров. В <code style="color:#7952bd;background-color:#faf6ff;">name</code> названия, в <code style="color:#7952bd;background-color:#faf6ff;">price</code> цены, в <code style="color:#7952bd;background-color:#faf6ff;">stock</code> остатки. Выберите клавиатуру и её <code style="color:#7952bd;background-color:#faf6ff;">price</code>. На пересечении окажется 6490.00. Такая точка пересечения строки и столбца называется ячейкой.</p>
+
+<p style="font-size:18px;color:#352b45;margin:0 0 20px;">Сами названия столбцов над данными не являются ещё одним товаром. В <code style="color:#7952bd;background-color:#faf6ff;">products</code> четыре записи и четыре столбца, числа просто совпали. Если появится новый товар, записей станет пять, а столбцы могут остаться теми же. Сейчас ничего не добавляем, только учимся читать таблицу.</p>
+
+<p style="color:#302b39; font-size:18px;">Название таблицы тоже важно. <code style="color:#7952bd;">products</code> содержит товары, <code style="color:#7952bd;">customers</code> клиентов, <code style="color:#7952bd;">orders</code> заказы. Эти таблицы входят в одну учебную базу. Давайте переключимся между ними и посмотрим, как меняются столбцы и записи.</p>
+
+<p><iframe height="326" scrolling="no" src="https://zak618.github.io/stepik-course-pages/courses/307551-bad-sql-good-sql/modules/01-first-query/tables/embeds/database.html?v=tables-white-v1" style="background:#ffffff; border:0;" width="100%"></iframe></p>
+
+<p style="font-size:18px;color:#352b45;margin:0 0 20px;">Переключитесь на <code style="color:#7952bd;background-color:#faf6ff;">customers</code>. Здесь строка описывает уже покупателя, поэтому вместо цены и остатка нужны имя и телефон. А у заказа в <code style="color:#7952bd;background-color:#faf6ff;">orders</code> есть собственный номер, номер покупателя и сумма. Набор столбцов зависит от того, о чём эта таблица.</p>
+
+<p style="font-size:18px;color:#352b45;margin:0 0 20px;">Пока можно рассматривать данные прямо на странице. Скоро будем обращаться к ним через SQL, язык запросов. А выполнять запросы и хранить нашу учебную базу будет MySQL. Это разные вещи, язык и программа, которая с ним работает.</p>
+
+<p style="color:#302b39; font-size:18px;">Попробуйте теперь прочитать таблицу сами. Если для заказа нужны пять мониторов, какие два значения нужно найти и сравнить? После этого перейдём к типам данных и разберём, почему у телефона и цены разные правила хранения.</p>
