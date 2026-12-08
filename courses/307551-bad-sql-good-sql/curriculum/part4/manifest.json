@@ -400,7 +400,7 @@
     "sql": 120,
     "choices": 109
   },
-  "version": "sql20-v1",
+  "version": "sql20-v2",
   "sources": [
     {
       "url": "https://dev.mysql.com/doc/refman/26.10/en/window-function-descriptions.html",
