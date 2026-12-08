@@ -1,0 +1,538 @@
+{
+  "modules": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "lessons": [
+    {
+      "module": 16,
+      "title": "Соседние строки через LAG и LEAD",
+      "key": "neighbours",
+      "id": 2740256,
+      "unit": 2780755,
+      "tasks": [
+        4,
+        4
+      ]
+    },
+    {
+      "module": 16,
+      "title": "Границы окна через ROWS и RANGE",
+      "key": "frames",
+      "id": 2740263,
+      "unit": 2780762,
+      "tasks": [
+        3,
+        5
+      ]
+    },
+    {
+      "module": 16,
+      "title": "Накопительный итог",
+      "key": "running-ledger",
+      "id": 2740258,
+      "unit": 2780758,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 16,
+      "title": "Скользящее среднее",
+      "key": "moving-average",
+      "id": 2740261,
+      "unit": 2780761,
+      "tasks": [
+        4,
+        4
+      ]
+    },
+    {
+      "module": 16,
+      "title": "Первое и последнее значение в окне",
+      "key": "window-edges",
+      "id": 2740264,
+      "unit": 2780763,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 16,
+      "title": "Поиск серий событий",
+      "key": "sessions",
+      "id": 2740265,
+      "unit": 2780764,
+      "tasks": [
+        4,
+        5
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Рабочее окружение для своей базы",
+      "key": "own-environment",
+      "id": 2740267,
+      "unit": 2780765,
+      "tasks": [
+        3,
+        2
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Создание таблицы и выбор типов",
+      "key": "create-types",
+      "id": 2740268,
+      "unit": 2780766,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Первичный ключ при создании таблицы",
+      "key": "primary-keys",
+      "id": 2740269,
+      "unit": 2780768,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Уникальные значения",
+      "key": "unique-values",
+      "id": 2740270,
+      "unit": 2780769,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Внешний ключ при создании таблицы",
+      "key": "foreign-keys",
+      "id": 2740271,
+      "unit": 2780770,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "NOT NULL и CHECK",
+      "key": "required-checks",
+      "id": 2740272,
+      "unit": 2780771,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Изменение таблицы через ALTER TABLE",
+      "key": "alter-table",
+      "id": 2740273,
+      "unit": 2780772,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 17,
+      "title": "Структура без лишних повторов",
+      "key": "schema-design",
+      "id": 2740274,
+      "unit": 2780773,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Добавление строк через INSERT",
+      "key": "insert-rows",
+      "id": 2740276,
+      "unit": 2780775,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Транзакция и откат изменений",
+      "key": "rollback",
+      "id": 2740275,
+      "unit": 2780774,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Обновление данных через UPDATE",
+      "key": "update-safely",
+      "id": 2740277,
+      "unit": 2780776,
+      "tasks": [
+        4,
+        4
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Удаление строк через DELETE",
+      "key": "delete-safely",
+      "id": 2740278,
+      "unit": 2780777,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Проверка данных до и после изменения",
+      "key": "change-audit",
+      "id": 2740279,
+      "unit": 2780778,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Повторяющиеся ключи и ON DUPLICATE KEY UPDATE",
+      "key": "upsert",
+      "id": 2740280,
+      "unit": 2780779,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 18,
+      "title": "Импорт CSV",
+      "key": "csv-import",
+      "id": 2740281,
+      "unit": 2780780,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Транзакции в приложении",
+      "key": "application-transaction",
+      "id": 2740282,
+      "unit": 2780781,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Ошибка в середине транзакции",
+      "key": "transaction-errors",
+      "id": 2740283,
+      "unit": 2780782,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Одновременные изменения",
+      "key": "concurrent-writes",
+      "id": 2740285,
+      "unit": 2780784,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Уровни изоляции",
+      "key": "isolation",
+      "id": 2740286,
+      "unit": 2780785,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Блокировки",
+      "key": "row-locks",
+      "id": 2740287,
+      "unit": 2780786,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 19,
+      "title": "Взаимные блокировки",
+      "key": "deadlocks",
+      "id": 2740288,
+      "unit": 2780787,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 20,
+      "title": "План выполнения и EXPLAIN",
+      "key": "explain-first",
+      "id": 2740289,
+      "unit": 2780788,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Как база читает таблицу",
+      "key": "access-paths",
+      "id": 2740292,
+      "unit": 2780791,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Первый индекс",
+      "key": "first-index",
+      "id": 2740294,
+      "unit": 2780792,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Индекс по нескольким столбцам",
+      "key": "composite-index",
+      "id": 2740295,
+      "unit": 2780793,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Когда индекс не помогает",
+      "key": "index-limits",
+      "id": 2740296,
+      "unit": 2780794,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Зачем планировщику статистика",
+      "key": "optimizer-statistics",
+      "id": 2740298,
+      "unit": 2780796,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Измерения через EXPLAIN ANALYZE",
+      "key": "explain-analyze",
+      "id": 2740290,
+      "unit": 2780789,
+      "tasks": [
+        3,
+        3
+      ]
+    },
+    {
+      "module": 20,
+      "title": "Сравнение измерений",
+      "key": "measurements",
+      "id": 2740299,
+      "unit": 2780797,
+      "tasks": [
+        3,
+        4
+      ]
+    }
+  ],
+  "counts": {
+    "lessons": 35,
+    "theory": 70,
+    "tasks": 229,
+    "sql": 120,
+    "choices": 109
+  },
+  "version": "sql20-v1",
+  "sources": [
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/window-function-descriptions.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/window-functions-frames.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/aggregate-functions.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/connecting-disconnecting.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/introducing-the-github-availability-report/",
+      "label": "Разбор предела идентификаторов у GitHub"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/data-types.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/constraint-primary-key.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/constraint-invalid-data.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/create-table-foreign-keys.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/create-table-check-constraints.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/alter-table.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/insert.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/commit.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/update.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage",
+      "label": "Как Atlassian разбирала ошибку удаления"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/delete.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/information-functions.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/insert-on-duplicate.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/load-data.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-autocommit-commit-rollback.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-error-handling.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/implicit-commit.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-locks-set.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-transaction-isolation-levels.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-locking-reads.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-deadlocks-handling.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/explain-output.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://github.blog/news-insights/company-news/an-update-on-recent-service-disruptions/",
+      "label": "Как GitHub разбирала нагрузку на базу"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/create-index.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/multiple-column-indexes.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/range-optimization.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/innodb-persistent-stats.html",
+      "label": "Документация MySQL"
+    },
+    {
+      "url": "https://dev.mysql.com/doc/refman/26.10/en/explain.html",
+      "label": "Документация MySQL"
+    }
+  ]
+}
